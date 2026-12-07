@@ -1,4 +1,4 @@
-"""Utilitarios de audio do canal: montagem com pausas e tratamento 'documentario'."""
+"""Utilitarios de audio do projeto: montagem com pausas e tratamento 'documentario'."""
 import subprocess
 from pathlib import Path
 

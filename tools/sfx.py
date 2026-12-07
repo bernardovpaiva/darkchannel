@@ -1,4 +1,4 @@
-"""Gera a biblioteca de efeitos sonoros do canal, 100% sintetizada (sem direitos autorais).
+"""Gera a biblioteca de efeitos sonoros do projeto, 100% sintetizada (sem direitos autorais).
 Saida: video/public/sfx/*.wav"""
 import subprocess
 from pathlib import Path
