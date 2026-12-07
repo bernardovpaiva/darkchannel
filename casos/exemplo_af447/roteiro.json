@@ -1,0 +1,716 @@
+{
+ "caso": "exemplo_af447",
+ "numero": "001",
+ "titulo": "Voo AF447",
+ "fonte": "BEA, relatório final (julho de 2012)",
+ "config": {
+  "estilo": "v2",
+  "velocidade": 1.38,
+  "fator_pausa": 0.45,
+  "trilha": "tensao",
+  "vozes": {
+   "narrador": {
+    "exaggeration": 0.72
+   }
+  },
+  "trilha_volume": 0.08,
+  "camera": "hibrida",
+  "sincronia": "whisper"
+ },
+ "blocos": [
+  {
+   "id": "abertura",
+   "cena": {
+    "tipo": "aviao_noite"
+   },
+   "sfx": [
+    {
+     "som": "trovao",
+     "em": 0.0,
+     "vol": 0.9
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Os *motores* funcionavam. Os *comandos* funcionavam.",
+     "pausa": 0.25
+    }
+   ]
+  },
+  {
+   "id": "queda",
+   "cena": {
+    "tipo": "aviao_queda"
+   },
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "impacto",
+     "em": 2.2,
+     "vol": 0.8
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "E mesmo assim, esse avião caiu do céu com *228 pessoas* a bordo.",
+     "falado": "E mesmo assim, esse avião caiu do céu com duzentas e vinte e oito pessoas a bordo.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "confusos",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2",
+     "comandante"
+    ],
+    "emocao": "confuso",
+    "interrogacao": true
+   },
+   "sfx": [
+    {
+     "som": "corte",
+     "em": 0.0
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "E os três pilotos *não entenderam* o porquê... até o último segundo.",
+     "pausa": 0.35
+    }
+   ]
+  },
+  {
+   "id": "comandante",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2",
+     "comandante"
+    ],
+    "acao": "comandante_sai",
+    "etiqueta": {
+     "quem": "comandante",
+     "texto": "58 ANOS · 11 MIL HORAS DE VOO"
+    }
+   },
+   "sfx": [
+    {
+     "som": "bip",
+     "em": 0.3
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "O comandante, o *mais experiente* a bordo, sai pra descansar.",
+     "pausa": 0.25
+    }
+   ],
+   "camera": [
+    {
+     "na": 0.0,
+     "sujeito": "comandante",
+     "plano": "proximo"
+    },
+    {
+     "na": "sai",
+     "sujeito": "grupo",
+     "plano": "geral"
+    }
+   ]
+  },
+  {
+   "id": "novato",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2"
+    ],
+    "foco": "copiloto2",
+    "etiqueta": {
+     "quem": "copiloto2",
+     "texto": "32 ANOS · NO CONTROLE"
+    }
+   },
+   "sfx": [
+    {
+     "som": "bip",
+     "em": 0.2
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "No controle, fica o *mais novo* da cabine. *Trinta e dois anos*.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "gelo",
+   "cena": {
+    "tipo": "gelo_sensor",
+    "velocidade_ini": 275,
+    "velocidade_fim": 60,
+    "marcos": {
+     "gelo": "gelo",
+     "normal": "normal",
+     "queda": "despenca"
+    }
+   },
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "bip",
+     "na": "normal",
+     "vol": 0.5
+    },
+    {
+     "som": "impacto",
+     "na": "despenca",
+     "vol": 0.55
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "*Oito minutos* depois, tudo indica que cristais de *gelo* entopem os sensores de velocidade. O avião voava normal... mas no painel, a velocidade *despenca*.",
+     "pausa": 0.2
+    }
+   ]
+  },
+  {
+   "id": "alarme",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2"
+    ],
+    "emocao": "assustado",
+    "alarme": true,
+    "marcos": {
+     "alarme": "desliga"
+    }
+   },
+   "sfx": [
+    {
+     "som": "alarme",
+     "na": "desliga",
+     "vol": 0.7
+    },
+    {
+     "som": "impacto",
+     "na": "desliga",
+     "vol": 0.5
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Sem uma velocidade confiável, o piloto automático *desliga*. E é aqui que tudo começa a dar *errado*.",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "id": "comandos",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2"
+    ],
+    "foco": "copiloto2",
+    "emocao": "tenso"
+   },
+   "sfx": [
+    {
+     "som": "corte",
+     "em": 0.0
+    }
+   ],
+   "falas": [
+    {
+     "voz": "cabine",
+     "texto": "Estou com os comandos.",
+     "tela": {
+      "quem": "copiloto2"
+     },
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "manche",
+   "cena": {
+    "tipo": "manche"
+   },
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "riser",
+     "em": 0.6,
+     "vol": 0.5
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "E ele *puxa o manche* pra trás. O nariz do avião *sobe*.",
+     "pausa": 0.2
+    }
+   ]
+  },
+  {
+   "id": "subida",
+   "cena": {
+    "tipo": "altitude",
+    "de": 35000,
+    "ate": 38000
+   },
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Sobe até quase *38 mil pés*... e agora sim, perde velocidade *de verdade*.",
+     "falado": "Sobe até quase trinta e oito mil pés... e agora sim, perde velocidade de verdade.",
+     "pausa": 0.25
+    }
+   ]
+  },
+  {
+   "id": "estol",
+   "cena": {
+    "tipo": "estol"
+   },
+   "sfx": [
+    {
+     "som": "corte",
+     "em": 0.0
+    },
+    {
+     "som": "impacto",
+     "em": 4.5,
+     "vol": 0.6
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Sem velocidade, a asa *para de sustentar* o avião. Isso tem nome: *estol*.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "alarme_estol",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2"
+    ],
+    "emocao": "tenso",
+    "alarme": "estol"
+   },
+   "sfx": [
+    {
+     "som": "estol",
+     "em": 0.0,
+     "vol": 0.6
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "E um alarme começa a *gritar* na cabine.",
+     "pausa": 0.15
+    }
+   ]
+  },
+  {
+   "id": "ninguem",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2"
+    ],
+    "emocao": "focado",
+    "alarme": "estol",
+    "contador": {
+     "ate": 54,
+     "sufixo": "s"
+    }
+   },
+   "sfx": [
+    {
+     "som": "estol",
+     "em": 0.0,
+     "vol": 0.45
+    },
+    {
+     "som": "estol",
+     "em": 2.9,
+     "vol": 0.45
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Por *54 segundos*, ele toca sem parar. E *ninguém* fala dele.",
+     "falado": "Por cinquenta e quatro segundos, ele toca sem parar. E ninguém fala dele.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "chama",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2"
+    ],
+    "foco": "copiloto1",
+    "emocao": "assustado"
+   },
+   "sfx": [
+    {
+     "som": "bip",
+     "em": 0.1
+    },
+    {
+     "som": "bip",
+     "em": 0.6
+    },
+    {
+     "som": "bip",
+     "em": 1.1
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "O outro copiloto chama o comandante. *Várias vezes*.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "cena": {
+    "tipo": "cta"
+   },
+   "sfx": [
+    {
+     "som": "riser",
+     "em": 0.0,
+     "vol": 0.5
+    },
+    {
+     "som": "bip",
+     "em": 2.2,
+     "vol": 0.7
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Se você nunca tinha ouvido essa história, *segue o perfil*. Porque o pior ainda *não chegou*.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "volta",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2",
+     "comandante"
+    ],
+    "acao": "comandante_volta",
+    "emocao": "assustado"
+   },
+   "sfx": [
+    {
+     "som": "corte",
+     "em": 0.0
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Um minuto e meio depois, o comandante *volta*.",
+     "pausa": 0.25
+    }
+   ]
+  },
+  {
+   "id": "sem_indicacao",
+   "cena": {
+    "tipo": "cabine",
+    "presentes": [
+     "copiloto1",
+     "copiloto2",
+     "comandante"
+    ],
+    "foco": "copiloto2",
+    "emocao": "assustado"
+   },
+   "sfx": [
+    {
+     "som": "corte",
+     "em": 0.0
+    }
+   ],
+   "falas": [
+    {
+     "voz": "cabine",
+     "texto": "Eu não tenho mais nenhuma indicação.",
+     "tela": {
+      "quem": "copiloto2"
+     },
+     "pausa": 0.35
+    }
+   ]
+  },
+  {
+   "id": "paradoxo_cala",
+   "cena": {
+    "tipo": "paradoxo",
+    "fase": 1
+   },
+   "sfx": [
+    {
+     "som": "estol",
+     "em": 0.0,
+     "vol": 0.5
+    },
+    {
+     "som": "estol",
+     "em": 2.9,
+     "vol": 0.5,
+     "dur": 2.2
+    },
+    {
+     "som": "corte",
+     "em": 5.1,
+     "vol": 0.8
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "O detalhe mais *cruel*: com a velocidade baixa demais, o computador descarta os dados... e o alarme *se cala*.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "paradoxo_volta",
+   "cena": {
+    "tipo": "paradoxo",
+    "fase": 2
+   },
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "estol",
+     "em": 3.1,
+     "vol": 0.6
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Quando o piloto *baixa o nariz*, o caminho pra sair do estol, o alarme *volta a gritar*.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "despenca",
+   "cena": {
+    "tipo": "despenca"
+   },
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "riser",
+     "em": 0.5,
+     "vol": 0.7
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "O avião despenca quase *11 mil pés por minuto*... com o nariz *ainda apontado pra cima*.",
+     "falado": "O avião despenca quase onze mil pés por minuto... com o nariz ainda apontado pra cima.",
+     "pausa": 0.2
+    }
+   ]
+  },
+  {
+   "id": "impacto",
+   "cena": {
+    "tipo": "impacto"
+   },
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "impacto",
+     "em": 0.8,
+     "vol": 0.9
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "*4 minutos e 23 segundos* depois do piloto automático desligar, ele atinge o *oceano*.",
+     "falado": "Quatro minutos e vinte e três segundos depois do piloto automático desligar, ele atinge o oceano.",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "id": "silencio",
+   "cena": {
+    "tipo": "silencio",
+    "texto": "NENHUM PEDIDO DE SOCORRO"
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "*Nenhum* pedido de socorro foi enviado.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "id": "busca",
+   "cena": {
+    "tipo": "busca"
+   },
+   "sfx": [
+    {
+     "som": "bip",
+     "na": "achadas",
+     "vol": 0.6
+    },
+    {
+     "som": "bip",
+     "na": "meses",
+     "vol": 0.6
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "As caixas-pretas só foram achadas *23 meses* depois.",
+     "falado": "As caixas-pretas só foram achadas vinte e três meses depois.",
+     "pausa": 0.3
+    }
+   ]
+  },
+  {
+   "id": "calendario",
+   "cena": {
+    "tipo": "calendario"
+   },
+   "sfx": [
+    {
+     "som": "corte",
+     "em": 0.0
+    },
+    {
+     "som": "impacto",
+     "em": 4.3,
+     "vol": 0.6
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "E o detalhe que dói: a troca daqueles sensores já tinha *começado*. O primeiro avião foi modificado *dois dias antes*.",
+     "pausa": 0.25
+    }
+   ]
+  },
+  {
+   "id": "antigos",
+   "cena": {
+    "tipo": "sondas"
+   },
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Esse aqui ainda voava com os *antigos*.",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": "pergunta",
+   "cena": {
+    "tipo": "pergunta"
+   },
+   "sfx": [
+    {
+     "som": "riser",
+     "em": 0.0,
+     "vol": 0.5
+    }
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Pra você, o que pesou mais: o *humano*... ou a *máquina*? Porque no fim...",
+     "pausa": 0.1,
+     "semente": 2
+    }
+   ]
+  }
+ ]
+}

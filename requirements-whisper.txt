@@ -1,0 +1,2 @@
+# Sincronia palavra a palavra (ambiente separado para nao conflitar com o Chatterbox)
+faster-whisper==1.2.1

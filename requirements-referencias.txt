@@ -1,0 +1,4 @@
+# So para gerar as vozes de referencia (uma vez)
+piper-tts==1.9.0
+soundfile==0.14.0
+imageio-ffmpeg==0.8.2

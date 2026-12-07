@@ -1,0 +1,402 @@
+{
+ "_nota": "Caixas [x, y, largura, altura] em px da cena 1080x1920 SEM camera. 'rosto' = fracao de cima da caixa que precisa ficar visivel e fora da legenda. 'padrao' = sujeito usado quando o roteiro nao diz nada. 'protegidos' = paineis de dados, textos e baloes que a camera nunca pode cortar nem jogar embaixo do logo (caixas aproximadas, com folga).",
+ "_area": {
+  "historia": [
+   40,
+   210,
+   1000,
+   1050
+  ],
+  "ancora": [
+   540,
+   735
+  ],
+  "legenda_topo": 1265,
+  "botoes_x": 950,
+  "botoes_y": [
+   760,
+   1560
+  ],
+  "seguro": [
+   16,
+   205,
+   1064,
+   1265
+  ]
+ },
+ "_tipos": {
+  "cabine": {
+   "padrao": "grupo",
+   "continua": true,
+   "sujeitos": {
+    "grupo": [
+     80,
+     400,
+     920,
+     740
+    ],
+    "copiloto1": [
+     85,
+     560,
+     400,
+     580,
+     0.5
+    ],
+    "copiloto2": [
+     595,
+     560,
+     400,
+     580,
+     0.5
+    ],
+    "comandante": [
+     375,
+     380,
+     330,
+     500,
+     0.5
+    ],
+    "alarme": [
+     140,
+     370,
+     800,
+     200
+    ]
+   },
+   "protegidos_se": {
+    "alarme": [
+     140,
+     370,
+     800,
+     190
+    ],
+    "balao_copiloto1": [
+     70,
+     330,
+     620,
+     275
+    ],
+    "balao_copiloto2": [
+     390,
+     330,
+     620,
+     275
+    ],
+    "balao_comandante": [
+     230,
+     160,
+     620,
+     275
+    ]
+   }
+  },
+  "aviao_noite": {
+   "padrao": "aviao",
+   "sujeitos": {
+    "aviao": [
+     60,
+     690,
+     960,
+     320
+    ]
+   }
+  },
+  "aviao_queda": {
+   "padrao": "ceu",
+   "sujeitos": {
+    "ceu": [
+     60,
+     260,
+     960,
+     980
+    ]
+   }
+  },
+  "gelo_sensor": {
+   "padrao": "sonda",
+   "sujeitos": {
+    "sonda": [
+     440,
+     820,
+     420,
+     420
+    ],
+    "painel": [
+     70,
+     240,
+     520,
+     200
+    ]
+   },
+   "protegidos": [
+    [
+     70,
+     240,
+     560,
+     270
+    ],
+    [
+     640,
+     240,
+     420,
+     190
+    ]
+   ]
+  },
+  "_outros": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   }
+  },
+  "altitude": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     60,
+     240,
+     470,
+     200
+    ],
+    [
+     640,
+     240,
+     400,
+     235
+    ]
+   ]
+  },
+  "paradoxo": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     620,
+     290,
+     370,
+     235
+    ],
+    [
+     90,
+     300,
+     450,
+     210
+    ]
+   ]
+  },
+  "despenca": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     60,
+     240,
+     470,
+     200
+    ],
+    [
+     60,
+     460,
+     540,
+     235
+    ]
+   ]
+  },
+  "busca": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     60,
+     260,
+     430,
+     90
+    ],
+    [
+     60,
+     380,
+     470,
+     170
+    ]
+   ]
+  },
+  "calendario": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     170,
+     275,
+     740,
+     45
+    ],
+    [
+     70,
+     330,
+     260,
+     300
+    ],
+    [
+     630,
+     380,
+     260,
+     300
+    ]
+   ]
+  },
+  "sondas": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     40,
+     420,
+     460,
+     300
+    ],
+    [
+     590,
+     380,
+     460,
+     420
+    ]
+   ]
+  },
+  "pergunta": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     100,
+     330,
+     340,
+     420
+    ],
+    [
+     640,
+     330,
+     340,
+     420
+    ]
+   ]
+  },
+  "silencio": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     90,
+     420,
+     900,
+     360
+    ],
+    [
+     60,
+     860,
+     960,
+     70
+    ]
+   ]
+  },
+  "manche": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     330,
+     250,
+     420,
+     420
+    ]
+   ]
+  },
+  "cta": {
+   "padrao": "cena",
+   "sujeitos": {
+    "cena": [
+     60,
+     230,
+     960,
+     1020
+    ]
+   },
+   "protegidos": [
+    [
+     200,
+     330,
+     680,
+     330
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+# ambientes e dependencias
+.venv*/
+__pycache__/
+video/node_modules/
+
+# gerados (pesados ou regeneraveis)
+voz/
+saida/
+video/out/
+video/public/casos/
+video/public/sfx/
+casos/*/audio/
+
+# segredos (tokens das APIs de postagem) — nunca versionar
+segredos/
+.env
+*.env
